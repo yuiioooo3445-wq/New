@@ -1,0 +1,28 @@
+body{margin:0;font-family:'Cairo',sans-serif;background:#000;color:#fff;}
+header{background:#111;padding:15px 40px;display:flex;justify-content:space-between;align-items:center;position:sticky;top:0;z-index:1000;}
+header h1{color:#e60000;font-size:28px;font-weight:bold;margin:0;}
+nav a{color:#fff;margin-left:20px;text-decoration:none;font-weight:500;transition:color .3s;}
+nav a:hover{color:#e60000;}
+.hero{height:70vh;display:flex;justify-content:center;align-items:center;text-align:center;background-size:cover;background-position:center;}
+.hero-content h2{font-size:48px;color:#fff;margin-bottom:15px;}
+.hero-content p{font-size:20px;color:#ccc;margin-bottom:30px;}
+.btn{background:#e60000;color:#fff;padding:14px 30px;border-radius:30px;font-size:18px;text-decoration:none;transition:background .3s,transform .2s;}
+.btn:hover{background:#b30000;transform:scale(1.05);}
+.section{padding:60px 20px;text-align:center;}
+h3{font-size:32px;color:#e60000;margin-bottom:40px;}
+.services-grid{display:flex;flex-wrap:wrap;justify-content:center;gap:20px;}
+.service-box{background:#111;padding:20px;border-radius:10px;width:250px;transition:transform .3s;}
+.service-box:hover{transform:translateY(-5px);}
+.service-box i{font-size:36px;color:#e60000;margin-bottom:10px;}
+.portfolio-grid{display:flex;flex-wrap:wrap;justify-content:center;gap:20px;}
+.portfolio-item{position:relative;width:250px;}
+.portfolio-item img{width:100%;border-radius:10px;}
+.overlay{position:absolute;bottom:0;background:rgba(230,0,0,.8);color:#fff;width:100%;text-align:center;padding:10px;border-radius:0 0 10px 10px;}
+.pricing-table{display:flex;flex-wrap:wrap;justify-content:center;gap:20px;}
+.pricing-item{background:#111;padding:20px;border-radius:10px;width:250px;transition:transform .3s;}
+.pricing-item:hover{transform:translateY(-5px);}
+.contact-section{background:#111;padding:30px;border-radius:10px;max-width:600px;margin:0 auto;}
+.contact-form input, .contact-form select, .contact-form textarea{width:100%;padding:10px;margin:10px 0;border-radius:5px;border:none;}
+.contact-form button{width:100%;}
+.whatsapp-btn{position:fixed;bottom:20px;right:20px;background:#25d366;color:#fff;font-size:28px;padding:15px;border-radius:50%;z-index:1000;text-align:center;text-decoration:none;}
+footer{background:#111;padding:20px;text-align:center;margin-top:20px;}
